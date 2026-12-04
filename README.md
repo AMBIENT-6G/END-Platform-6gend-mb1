@@ -23,7 +23,7 @@ A key feature of the board is its configurable signal routing architecture. Thro
 - 32.768 kHz crystal oscillator for RTC and low-power timing
 - Separate **VCC** and **VBAT** power domains
 - Extensive test point coverage for debugging and validation
-- Designed for energy-neutral embedded system research and development 【1-9b4be1】
+- Designed for energy-neutral embedded system research and development
 
 ## Board Image
 
@@ -41,7 +41,7 @@ The motherboard is built around the **STM32U031F8** microcontroller from STMicro
 - Small PCB footprint
 - Long battery-life suitability
 
-The MCU acts as the central controller of the END Platform and coordinates all connected daughter boards. 【1-9b4be1】
+The MCU acts as the central controller of the END Platform and coordinates all connected daughter boards.
 
 ### Daughter Board Interfaces
 
@@ -55,7 +55,7 @@ The motherboard exposes dedicated connectors for platform expansion:
 | STORAGE | Energy storage modules |
 | POWER | Energy harvesting and power management modules |
 
-These connectors provide access to communication interfaces, control signals, and power rails to support a wide range of hardware configurations. 【1-9b4be1】
+These connectors provide access to communication interfaces, control signals, and power rails to support a wide range of hardware configurations.
 
 ### Flexible Signal Routing
 
@@ -69,7 +69,7 @@ This approach enables:
 - Custom interrupt routing
 - Evaluation of different daughter board combinations
 
-The result is a highly adaptable research platform that can be reconfigured without requiring new motherboard revisions. 【1-9b4be1】
+The result is a highly adaptable research platform that can be reconfigured without requiring new motherboard revisions.
 
 ### Clocking
 
@@ -80,7 +80,7 @@ A dedicated **32.768 kHz crystal oscillator** provides accurate low-frequency ti
 - Low-power operation
 - Long-term timing accuracy
 
-These capabilities are particularly important for energy-neutral and battery-powered applications. 【1-9b4be1】
+These capabilities are particularly important for energy-neutral and battery-powered applications.
 
 ### Power Domains
 
@@ -91,7 +91,7 @@ The motherboard distributes two primary supply rails throughout the platform:
 | VCC | Main regulated system supply |
 | VBAT | Battery or energy storage supply |
 
-Both rails are available to daughter boards, enabling experiments with different power-management and energy-harvesting architectures. 【1-9b4be1】
+Both rails are available to daughter boards, enabling experiments with different power-management and energy-harvesting architectures.
 
 ## Development and Debugging
 
@@ -105,7 +105,7 @@ The SWD interface supports:
 - Register and memory inspection
 - Real-time system analysis
 
-In addition, multiple test points are available throughout the design to simplify hardware validation and troubleshooting. 【1-9b4be1】
+In addition, multiple test points are available throughout the design to simplify hardware validation and troubleshooting.
 
 ## Typical Applications
 
