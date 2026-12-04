@@ -10330,7 +10330,7 @@
 				)
 			)
 		)
-		(property "Part Number" " 20021111-00010T4LF "
+		(property "Part Number" "20021111-00010T4LF"
 			(at 292.1 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -10352,7 +10352,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" " 649-221111-00010T4LF "
+		(property "Supplier Part Number" "649-221111-00010T4LF"
 			(at 292.1 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -17952,6 +17952,50 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Kyocera AVX"
+			(at 129.54 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "06035A9R0C4T2A"
+			(at 129.54 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Mouser"
+			(at 129.54 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "581-06035A9R0C4T2A"
+			(at 129.54 154.94 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d7eaf6e4-3d17-439b-a20d-2959ef3eca78")
 		)
@@ -21063,7 +21107,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 214.63 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21074,7 +21118,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "GCM188R71H103KA37J"
 			(at 214.63 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -21096,7 +21140,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" ""
+		(property "Supplier Part Number" "81-GCM188R71H103KA7J"
 			(at 214.63 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22332,6 +22376,50 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Kyocera AVX"
+			(at 129.54 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "06035A9R0C4T2A"
+			(at 129.54 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Mouser"
+			(at 129.54 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "581-06035A9R0C4T2A"
+			(at 129.54 162.56 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2756697a-c603-4886-b043-2622b5d999ff")
 		)
@@ -22491,7 +22579,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Murata"
 			(at 186.69 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22502,7 +22590,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "GRM188Z71A475ME15D"
 			(at 186.69 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22524,7 +22612,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" ""
+		(property "Supplier Part Number" "81-GRM188Z71A475ME5D"
 			(at 186.69 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24300,7 +24388,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "Kyocera AVX"
 			(at 227.33 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24311,7 +24399,7 @@
 				)
 			)
 		)
-		(property "Part Number" ""
+		(property "Part Number" "KAM15AR71A105MT"
 			(at 227.33 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -24333,7 +24421,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" ""
+		(property "Supplier Part Number" " 581-KAM15AR71A105MT "
 			(at 227.33 109.22 0)
 			(hide yes)
 			(show_name no)

@@ -608,7 +608,7 @@
       "method": 0,
       "sort_order": 1
     },
-    "bom_export_filename": "./${ProjectName}-components.csv",
+    "bom_export_filename": "2026b/${ProjectName}-components.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
